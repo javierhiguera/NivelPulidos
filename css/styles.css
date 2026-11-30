@@ -1,3 +1,4 @@
+
 /* ===== FUENTES LOCALES ===== */
 @font-face {
   font-family: "Northwell";
@@ -27,7 +28,6 @@
   font-style: normal;
   font-display: swap;
 }
-
 @font-face {
   font-family: "Syne";
   src: url("../assets/tagback/Syne-VariableFont_wght.ttf") format("truetype");
@@ -111,7 +111,7 @@ button, input, select, textarea { font: inherit; }
   white-space: nowrap;
 }
 .nav nav a {
-  color: #d1d9e0; 
+  color: #d1d9e0;
   opacity: .9;
   transition: opacity .25s ease, color .25s ease;
   text-transform: uppercase;
@@ -189,7 +189,7 @@ h1 span { display: block; }
 .hero-text {
   max-width: 650px;
   margin: 30px auto;
-  color: #d1d9e0; 
+  color: #d1d9e0;
   font-size: 25px;
   line-height: 1.6;
   font-style: normal;
@@ -199,7 +199,7 @@ h1 span { display: block; }
 
 .eyebrow {
   margin: 0 0 18px;
-  color: #4a8abe; 
+  color: #4a8abe;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 4px;
@@ -260,7 +260,7 @@ h2 {
 .whatsapp {
   background-image: linear-gradient(30deg, #7acc00, #a2ff00, #7acc00);
   box-shadow: 0 4px 15px rgba(162, 255, 0, 0.3);
-  color: #020812; 
+  color: #020812;
 }
 .submit {
   width: 100%;
@@ -325,9 +325,9 @@ h2 {
   align-items: flex-start;
   height: 100%;
 }
-.quote .form-info h2 { 
-  text-align: left; 
-  margin: 0; 
+.quote .form-info h2 {
+  text-align: left;
+  margin: 0;
 }
 
 .introduction {
@@ -335,9 +335,9 @@ h2 {
   flex-direction: column;
   justify-content: center;
 }
-.introduction h2 { 
-  text-align: left; 
-  margin: 0 0 35px 0; 
+.introduction h2 {
+  text-align: left;
+  margin: 0 0 35px 0;
 }
 
 .introduction .text { text-align: center; }
@@ -581,17 +581,27 @@ textarea { resize: vertical; min-height: 130px; border-radius: 20px !important; 
   object-fit: contain;
 }
 
+/* PALABRA TAGBACK */
+.tagback-footer .tagback-word {
+  color: #FFFFFF;
+  font-family: "Syne", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  text-transform: lowercase;
+}
+
 /* ===== NOSOTROS ===== */
 .introduction .text > p { line-height: 2; margin-bottom: 15px; color: #d1d9e0; font-size: 16px; text-align: center; }
-.introduction .text .director-quote-text { 
-  font-family: "Northwell", "SF Pro Display", cursive; 
-  font-style: normal; 
-  font-weight: normal; 
+.introduction .text .director-quote-text {
+  font-family: "Northwell", "SF Pro Display", cursive;
+  font-style: normal;
+  font-weight: normal;
   font-size: 30px;
-  line-height: 1.4; 
-  color: #ffffff; 
-  margin-bottom: 25px; 
-  text-align: center; 
+  line-height: 1.4;
+  color: #ffffff;
+  margin-bottom: 25px;
+  text-align: center;
   text-shadow: 0 1px 5px rgba(0,0,0,0.3);
 }
 .director-name { display: inline-flex; align-items: center; gap: 6px; font-size: 16px; color: #ffffff; font-weight: bold; text-align: center; justify-content: center; }
@@ -636,7 +646,7 @@ textarea { resize: vertical; min-height: 130px; border-radius: 20px !important; 
   .prev-btn { left: -12px; }
   .next-btn { right: -12px; }
   .form-layout, .two-columns { grid-template-columns: 1fr; gap: 30px; }
-  
+
   .quote .form-info {
     align-items: center;
     height: auto;
@@ -684,7 +694,7 @@ textarea { resize: vertical; min-height: 130px; border-radius: 20px !important; 
   .button { width: 100%; justify-content: center; font-size: 15px; padding: 0.5em 1.2em; min-height: 46px; }
   .submit { font-size: 15px; min-height: 46px; padding: 0.5em 1.2em; }
   .cards { grid-template-columns: 1fr; gap: 12px; }
-  
+
   .card h3 { font-size: 22px !important; }
   .card p { font-size: 16px !important; }
   .surface-info strong { font-size: 22px !important; }
@@ -699,17 +709,17 @@ textarea { resize: vertical; min-height: 130px; border-radius: 20px !important; 
   .custom-select-trigger { padding: 13px 16px; border-radius: 999px !important; font-size: 15px; }
   .custom-options { border-radius: 16px; padding: 6px; }
   .custom-option { padding: 10px 14px; font-size: 15px; }
-  
+
   .gallery { width: calc(100% + 28px); max-width: none; margin-left: -14px; margin-right: -14px; padding: 4px 14px 8px; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
   .gallery-card { flex: 0 0 calc(100vw - 28px); min-width: calc(100vw - 28px); border-radius: 18px; }
   .gallery-btn { display: flex !important; width: 36px; height: 36px; }
   .prev-btn { left: 6px; }
   .next-btn { right: 6px; }
-  
+
   .comparison { aspect-ratio: 4 / 3; border-radius: 18px; }
   .comparison-handle { width: 38px; height: 38px; }
   .comparison-control { width: 54px; height: 54px; }
-  
+
   .section { padding: 40px 0; }
   input, textarea { padding: 13px 15px; font-size: 15px; }
   textarea { min-height: 100px; }
@@ -720,10 +730,10 @@ textarea { resize: vertical; min-height: 130px; border-radius: 20px !important; 
     font-size: 10px;
   }
   .introduction .text > p { font-size: 15px; }
-  
+
   .introduction .text .director-quote-text { font-size: 28px; line-height: 1.4; }
   .director-name { font-size: 15px; }
-  
+
   #backToTop { width: 50px; height: 50px; font-size: 20px; }
 }
 
