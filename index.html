@@ -270,8 +270,22 @@
 
       <img src="assets/logo/logo.png" alt="Nivel Pulidos" class="footer-logo-grande" />
       
-      <div class="copyright">Copyright © 2026 Nivel Pulidos All rights reserved.</div>
-      <a href="https://www.instagram.com/byjavierhiguera" target="_blank" rel="noopener noreferrer" class="creado-por">Created by Javier Higuera</a>
+      <div class="tagback-footer">
+        <span>© <span id="currentYear"></span> Nivel Pulidos. Todos los derechos reservados.</span>
+        <span>Desarrollado por</span>
+        <a
+          href="https://tagback.com.ar/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="TAGBACK - Diseño y desarrollo web"
+        >
+          <img src="assets/tagback/tagback.svg" alt="TAGBACK">
+        </a>
+      </div>
+
+      <script>
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+      </script>
     </div>
   </footer>
 
