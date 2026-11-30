@@ -570,7 +570,7 @@ textarea { resize: vertical; min-height: 130px; border-radius: 20px !important; 
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  color: inherit;
+  color: #FFFFFF;
   text-decoration: none;
 }
 
