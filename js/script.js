@@ -72,6 +72,12 @@ document.addEventListener('click', (e) => {
 });
 
 /* ===== FORMULARIO WHATSAPP ===== */
+document.querySelectorAll("#custom-superficie .custom-option").forEach((opt) =>
+  opt.addEventListener("click", () =>
+    document.querySelector("#custom-superficie")?.classList.remove("invalid")
+  )
+);
+
 const form = document.querySelector("#quote-form");
 
 form?.addEventListener("submit", (event) => {
@@ -88,6 +94,23 @@ form?.addEventListener("submit", (event) => {
   const metros = getValue("#metros");
   const descripcion = getValue("#descripcion");
 
+  // El campo oculto no se valida solo: avisamos si falta la superficie
+  if (!superficie) {
+    const box = document.querySelector("#custom-superficie");
+    box?.classList.add("invalid");
+    box?.scrollIntoView({ behavior: "smooth", block: "center" });
+    return;
+  }
+
+  const datos = [
+    `Nombre: ${nombre}`,
+    `Teléfono: ${telefono}`,
+    localidad && `Localidad: ${localidad}`,
+    `Superficie: ${superficie}`,
+    servicio && `Servicio: ${servicio}`,
+    metros && `Metros cuadrados aproximados: ${metros}`,
+  ].filter(Boolean).join("\n");
+
   const mensaje =
 `Hola
 
@@ -95,15 +118,7 @@ Vengo de la página de Nivel Pulidos porque me encuentro interesado/a en renovar
 
 ¿Me pueden brindar asesoramiento y presupuesto?
 
-Nombre: ${nombre}
-Teléfono: ${telefono}
-Localidad: ${localidad}
-Superficie: ${superficie}
-Servicio: ${servicio}
-Metros cuadrados aproximados: ${metros || "No especificado"}
-
-Descripción:
-${descripcion || "Sin descripción adicional."}`;
+${datos}${descripcion ? `\n\nDescripción:\n${descripcion}` : ""}`;
 
   const url =
     "https://wa.me/541125712689?text=" +
